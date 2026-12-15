@@ -107,3 +107,8 @@ Details: [docs/safety.md](docs/safety.md).
 - [Limitations and tips](docs/limitations.md)
 - [Research](docs/research.md): what other boosters and tuning guides do, with verdicts
 - [Spec](docs/spec.md) the behaviour follows; [design](DESIGN.md)
+
+## License
+
+GPL-3.0; see [LICENSE](LICENSE). It covers my own code and notes. The third-party products studied in
+`decomp/` and `docs/` remain their vendors' property.
