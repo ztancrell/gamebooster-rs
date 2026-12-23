@@ -1,6 +1,6 @@
 # gamebooster-rs
 
-> **Made with AI.** The code, docs and research in this repo were written by Claude Opus 5.5
+> *AI-assisted*: the code, docs and research in this repo were written by Claude Opus 5.5
 > (Anthropic) through Claude Code. I direct the project, make the decisions and test on real hardware.
 
 A small Windows CLI that tweaks the system for gaming with `boost` and undoes every change with
