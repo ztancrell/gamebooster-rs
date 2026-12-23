@@ -1,7 +1,7 @@
 # gamebooster-rs
 
-> *AI-assisted*: the code, docs and research in this repo were written by Claude Opus 5.5
-> (Anthropic) through Claude Code. I direct the project, make the decisions and test on real hardware.
+> [!NOTE]
+> **AI-assisted** · Written by Claude Opus 5.5, directed and tested by me <sup>[About my tags](https://github.com/ztancrell)</sup>
 
 A small Windows CLI that tweaks the system for gaming with `boost` and undoes every change with
 `restore`. No kernel driver, no network accelerator. Written in Rust for playing Battlefield 6 under
